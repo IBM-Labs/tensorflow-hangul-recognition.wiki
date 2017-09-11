@@ -32,15 +32,8 @@ To be Posted
 
 # Overview
 
-The following steps will be covered:
-* Generating image data using free Hangul-supported fonts found online and elastic distortion.
-* Converting images to TFRecords format to be used for input and training of the model.
-* Training and saving the model.
-* Using the saved model in a simple Android application.
-* Connecting the Watson Language Translator service to translate the characters.
+This journey will demonstrate the amalgamation of data creation, model training, model usage in a relatively practical application.
 
-
-![](https://github.com/IBM/janusgraph-utils/blob/master/doc/source/images/architecture.png)
 # Flow
 
 The following steps will be covered:
