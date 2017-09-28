@@ -45,7 +45,7 @@ In this journey, users will go through the process of generating their own Korea
 
 * [Watson Language Translator](https://www.ibm.com/watson/services/language-translator/): A service that converts text input in one language into a destination language for the end user using background from domain-specific models
 * [TensorFlow](https://www.tensorflow.org/): An open-source software library for Machine Intelligence.
-* [Android](https://developer.android.com/develop/index.html): An open-source mobile operation system based on the Linux kernel.
+* [Android](https://developer.android.com/develop/index.html): An open-source mobile operating system based on the Linux kernel.
 
 # Featured technologies
 
