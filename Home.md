@@ -4,7 +4,7 @@ Create a Mobile Handwritten Hangul Translation App
 
 # Short Description
 
-Create a mobile application leveraging TensorFlow and Watson Language Translator that will recognize and translate handwritten Korean characters.
+Create a mobile application leveraging TensorFlow that will recognize and translate handwritten Korean characters.
 
 # Offering Type
 
