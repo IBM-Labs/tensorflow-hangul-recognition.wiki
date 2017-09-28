@@ -1,6 +1,6 @@
 # Short Name
 
-Create a Mobile Hangul Translation App
+Create a Mobile Handwritten Hangul Translation App
 
 # Short Description
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-The Korean written language has thousands of unique characters that make up its words. In this journey, we learn how we can use TensorFlow and Watson Language Translator to make an Android app capable of recognizing and translating Korean words we draw on our devices.
+The Korean written language has thousands of unique characters that make up its words. In this journey, we learn how we can use TensorFlow and Watson Language Translator to make an Android app capable of recognizing and translating the Korean words we draw on our devices.
 
 # Authors
 
@@ -28,12 +28,10 @@ https://www.youtube.com/watch?v=Ynusw4RcyRY
 
 # Overview
 
-Hangul, the Korean alphabet, has 19 consonant and 21 vowel letters. Combinations of these letters give a total of 11,172 possible Hangul syllables/characters. However, only a small subset of these are typically used, so 
+Hangul, the Korean alphabet, has 19 consonant and 21 vowel letters. Combinations of these letters give a total of 11,172 possible Hangul syllables/characters. However, only a small subset of these are typically used.
 
-This journey will cover the creation process of an Android application that will utilize a TensorFlow model trained to recognize Korean characters. In this application, users will be able to draw a Korean character on their mobile device, and the application will attempt to infer what the character is by using the trained model. Furthermore, users will be able to form Korean words or sentences in the application which they can then translate using the Watson Language Translator service.
+In this journey, users will go through the process of generating their own Korean training data and then actually training a TensorFlow model themselves that will be able to classify some of the most common Hangul handwritten characters. Users will then build and run an Android application where they will be able to draw Korean characters on their mobile devices and have the characters be recognized using the trained model. Furthermore, users will be able to form Korean words or sentences in the application which they can then translate using the Watson Language Translator service.
 
-Here, we will go through the process of generating our own Korean training data, and then actually training
-a TensorFlow model ourselves.
 
 # Flow
 
