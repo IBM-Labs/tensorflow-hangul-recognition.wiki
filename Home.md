@@ -35,11 +35,15 @@ In this journey, users will go through the process of generating their own Korea
 
 # Flow
 
-![](https://raw.githubusercontent.com/IBM/tensorflow-hangul-recognition/master/doc/source/images/app-architecture.png)
+![](https://raw.githubusercontent.com/IBM/tensorflow-hangul-recognition/master/doc/source/images/app-architecture-2.png)
 
-1. The user draws a Korean character on their Android device.
-2. The drawn character is recognized using a pre-trained TensorFlow model and the Android TensorFlow Inference Interface.
-3. A string of the classified Korean characters is sent to the Watson Language Translator service to retrieve an English translation.
+1. The user downloads several Korean fonts to use for data generation.
+2. The images generated from the fonts are fed into a TensorFlow model for training.
+3. The user draws a Korean character on their Android device.
+4. The drawn character is recognized using the previously trained TensorFlow model and the
+   Android TensorFlow Inference Interface.
+5. A string of the classified Korean characters is sent to the Watson Language Translator
+   service to retrieve an English translation.
 
 # Included components
 
